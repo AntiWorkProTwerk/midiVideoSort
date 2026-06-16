@@ -5,7 +5,7 @@ param(
     # built-in templates in Resources/Misc/Max Devices/*.amxd:
     #   "aaaa" → Max Audio Effect (matches JSON amxdtype 1633771873 = 0x61616161)
     #   "mmmm" → Max MIDI  Effect (matches JSON amxdtype 1835887981 = 0x6D6D6D6D)
-    # Instrument tag not researched yet — add when needed.
+    # Instrument tag not researched yet, add when needed.
     [ValidateSet("aaaa", "mmmm")]
     [string]$DeviceTag  = "aaaa"
 )

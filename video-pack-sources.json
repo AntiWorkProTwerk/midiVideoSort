@@ -1,0 +1,103 @@
+[
+  {
+    "label": "Ocean",
+    "file": "coverr-ocean.mp4",
+    "page": "https://coverr.co/videos/the-ocean-arfjntmqk8",
+    "mp4": "https://cdn.coverr.co/videos/coverr-the-ocean-7381/720p.mp4",
+    "bytes": 4869923,
+    "status": "downloaded"
+  },
+  {
+    "label": "Forest",
+    "file": "coverr-dark-forest.mp4",
+    "page": "https://coverr.co/videos/dark-forest-nuemaprau7",
+    "mp4": "https://cdn.coverr.co/videos/coverr-dark-forest-1109/720p.mp4",
+    "bytes": 8355892,
+    "status": "downloaded"
+  },
+  {
+    "label": "City",
+    "file": "coverr-gloomy-city.mp4",
+    "page": "https://coverr.co/videos/gloomy-city-at-night-kglm0yzad1",
+    "mp4": "https://cdn.coverr.co/videos/coverr-gloomy-city-at-night-6099/720p.mp4",
+    "bytes": 5840351,
+    "status": "downloaded"
+  },
+  {
+    "label": "Road",
+    "file": "coverr-road-hills.mp4",
+    "page": "https://coverr.co/videos/a-road-through-the-hills-4pvck6kfn9",
+    "mp4": "https://cdn.coverr.co/videos/coverr-a-road-through-the-hills-6377/720p.mp4",
+    "bytes": 7526266,
+    "status": "downloaded"
+  },
+  {
+    "label": "Beach",
+    "file": "coverr-beach-friends.mp4",
+    "page": "https://coverr.co/videos/friends-having-fun-at-the-beach-d3tbtuo9br",
+    "mp4": "https://cdn.coverr.co/videos/coverr-friends-having-fun-at-the-beach-3211/720p.mp4",
+    "bytes": 4584922,
+    "status": "downloaded"
+  },
+  {
+    "label": "Glitter",
+    "file": "coverr-glitter.mp4",
+    "page": "https://coverr.co/videos/woman-blowing-glitter-uodkxrli5m",
+    "mp4": "https://cdn.coverr.co/videos/coverr-woman-blowing-glitter-8269/720p.mp4",
+    "bytes": 3774170,
+    "status": "downloaded"
+  },
+  {
+    "label": "Grass",
+    "file": "coverr-forest-grass.mp4",
+    "page": "https://coverr.co/videos/green-grass-in-the-forest-crqmhi7l2e",
+    "mp4": "https://cdn.coverr.co/videos/coverr-green-grass-in-the-forest-1378/720p.mp4",
+    "bytes": 6457152,
+    "status": "downloaded"
+  },
+  {
+    "label": "Fog",
+    "file": "coverr-foggy-forest.mp4",
+    "page": "https://coverr.co/videos/foggy-forest-06yshrbpk8",
+    "must": "foggy-forest",
+    "mp4": "https://cdn.coverr.co/videos/coverr-foggy-forest-8688/720p.mp4",
+    "bytes": 4947961,
+    "status": "downloaded"
+  },
+  {
+    "label": "Stream",
+    "file": "coverr-snow-stream.mp4",
+    "page": "https://coverr.co/videos/stream-next-to-the-road-hhiajcjvr6",
+    "must": "stream-next-to-the-road",
+    "mp4": "https://cdn.coverr.co/videos/coverr-stream-next-to-the-road-4482/720p.mp4",
+    "bytes": 4858214,
+    "status": "downloaded"
+  },
+  {
+    "label": "Tropic",
+    "file": "coverr-tropical-landscape.mp4",
+    "page": "https://coverr.co/videos/a-tropical-landscape-0lb0joigvv",
+    "must": "a-tropical-landscape",
+    "mp4": "https://cdn.coverr.co/videos/coverr-a-tropical-landscape-1027/720p.mp4",
+    "bytes": 5545620,
+    "status": "downloaded"
+  },
+  {
+    "label": "Beach2",
+    "file": "coverr-beach-to-ocean.mp4",
+    "page": "https://coverr.co/videos/beach-to-the-ocean-nqdz1npkco",
+    "must": "beach-to-the-ocean",
+    "mp4": "https://cdn.coverr.co/videos/coverr-beach-to-the-ocean-170/720p.mp4",
+    "bytes": 3395726,
+    "status": "downloaded"
+  },
+  {
+    "label": "Summer",
+    "file": "coverr-summer-sequence.mp4",
+    "page": "https://coverr.co/videos/summer-sequence-by-coverr-uwkjinuxyw",
+    "must": "summer-sequence",
+    "mp4": "https://cdn.coverr.co/videos/coverr-summer-sequence-by-coverr-4657/720p.mp4",
+    "bytes": 9195064,
+    "status": "downloaded"
+  }
+]

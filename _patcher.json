@@ -1,0 +1,7883 @@
+{
+  "patcher": {
+    "fileversion": 1,
+    "appversion": {
+      "major": 9,
+      "minor": 1,
+      "revision": 4,
+      "architecture": "x64",
+      "modernui": 1
+    },
+    "classnamespace": "box",
+    "rect": [
+      80,
+      80,
+      1180,
+      720
+    ],
+    "openinpresentation": 1,
+    "openrect": [
+      0,
+      0,
+      382,
+      68
+    ],
+    "openrectmode": 0,
+    "bgcolor": [
+      0.035,
+      0.052,
+      0.085,
+      1
+    ],
+    "default_fontsize": 10,
+    "default_fontname": "Arial Bold",
+    "gridsize": [
+      8,
+      8
+    ],
+    "boxanimatetime": 500,
+    "title": "midiVideoSort",
+    "boxes": [
+      {
+        "box": {
+          "id": "obj-title",
+          "maxclass": "comment",
+          "fontname": "Arial Bold",
+          "fontsize": 9,
+          "numinlets": 1,
+          "numoutlets": 0,
+          "patching_rect": [
+            20,
+            20,
+            140,
+            16
+          ],
+          "text": "MIDI VIDEO SORT",
+          "textcolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "presentation": 1,
+          "presentation_rect": [
+            8,
+            5,
+            120,
+            12
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-help",
+          "maxclass": "comment",
+          "fontname": "Arial Bold",
+          "fontsize": 8,
+          "numinlets": 1,
+          "numoutlets": 0,
+          "patching_rect": [
+            20,
+            42,
+            280,
+            16
+          ],
+          "text": "boundary video instrument",
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "presentation": 1,
+          "presentation_rect": [
+            8,
+            18,
+            240,
+            12
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-open",
+          "varname": "open",
+          "maxclass": "live.text",
+          "mode": 1,
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            72,
+            110,
+            22
+          ],
+          "presentation": 1,
+          "presentation_rect": [
+            8,
+            36,
+            132,
+            20
+          ],
+          "text": "Open Panel",
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            1,
+            0.65,
+            0.35,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            1,
+            0.65,
+            0.35,
+            0.5
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "textoncolor": [
+            0.05,
+            0.07,
+            0.11,
+            1
+          ],
+          "parameter_enable": 0,
+          "texton": "Close Panel"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-loadvideo",
+          "varname": "loadvideo",
+          "maxclass": "live.text",
+          "mode": 0,
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            140,
+            72,
+            80,
+            22
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            124,
+            34,
+            82,
+            18
+          ],
+          "text": "Load Video",
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            1,
+            0.65,
+            0.35,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            1,
+            0.65,
+            0.35,
+            0.5
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "textoncolor": [
+            0.05,
+            0.07,
+            0.11,
+            1
+          ],
+          "parameter_enable": 0
+        }
+      },
+      {
+        "box": {
+          "id": "obj-fullscreen",
+          "varname": "fullscreen",
+          "maxclass": "live.text",
+          "mode": 1,
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            72,
+            82,
+            22
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            212,
+            34,
+            86,
+            18
+          ],
+          "text": "Fullscreen",
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            1,
+            0.65,
+            0.35,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            1,
+            0.65,
+            0.35,
+            0.5
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "textoncolor": [
+            0.05,
+            0.07,
+            0.11,
+            1
+          ],
+          "parameter_enable": 1,
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "off",
+                "on"
+              ],
+              "parameter_initial": [
+                0
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "Fullscreen",
+              "parameter_shortname": "Full",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-enable",
+          "varname": "enable",
+          "maxclass": "live.text",
+          "mode": 1,
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            320,
+            72,
+            70,
+            22
+          ],
+          "presentation": 1,
+          "presentation_rect": [
+            148,
+            36,
+            80,
+            20
+          ],
+          "text": "Effect On",
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            1,
+            0.65,
+            0.35,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            1,
+            0.65,
+            0.35,
+            0.5
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "textoncolor": [
+            0.05,
+            0.07,
+            0.11,
+            1
+          ],
+          "parameter_enable": 1,
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "off",
+                "on"
+              ],
+              "parameter_initial": [
+                1
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "SortEnable",
+              "parameter_shortname": "Sort",
+              "parameter_type": 2
+            }
+          },
+          "texton": "Effect On"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-amount",
+          "varname": "amount",
+          "maxclass": "live.dial",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            "float"
+          ],
+          "patching_rect": [
+            20,
+            120,
+            38,
+            46
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            8,
+            70,
+            38,
+            44
+          ],
+          "parameter_enable": 1,
+          "activedialcolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "activeneedlecolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "needlecolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.6
+          ],
+          "panelcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "tribordercolor": [
+            0.55,
+            0.95,
+            0.85,
+            0.3
+          ],
+          "tricolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_initial": [
+                72
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "SortAmount",
+              "parameter_mmax": 100,
+              "parameter_mmin": 0,
+              "parameter_shortname": "Amount",
+              "parameter_type": 0,
+              "parameter_unitstyle": 1
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-threshold",
+          "varname": "threshold",
+          "maxclass": "live.dial",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            "float"
+          ],
+          "patching_rect": [
+            70,
+            120,
+            38,
+            46
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            50,
+            70,
+            38,
+            44
+          ],
+          "parameter_enable": 1,
+          "activedialcolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "activeneedlecolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "needlecolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.6
+          ],
+          "panelcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "tribordercolor": [
+            0.55,
+            0.95,
+            0.85,
+            0.3
+          ],
+          "tricolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_initial": [
+                48
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "SortThreshold",
+              "parameter_mmax": 100,
+              "parameter_mmin": 0,
+              "parameter_shortname": "Thresh",
+              "parameter_type": 0,
+              "parameter_unitstyle": 1
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-length",
+          "varname": "length",
+          "maxclass": "live.dial",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            "float"
+          ],
+          "patching_rect": [
+            120,
+            120,
+            38,
+            46
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            92,
+            70,
+            38,
+            44
+          ],
+          "parameter_enable": 1,
+          "activedialcolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "activeneedlecolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "needlecolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.6
+          ],
+          "panelcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "tribordercolor": [
+            0.55,
+            0.95,
+            0.85,
+            0.3
+          ],
+          "tricolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_initial": [
+                58
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "LengthReach",
+              "parameter_mmax": 100,
+              "parameter_mmin": 0,
+              "parameter_shortname": "Length",
+              "parameter_type": 0,
+              "parameter_unitstyle": 1
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-hue",
+          "varname": "hue",
+          "maxclass": "live.dial",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            "float"
+          ],
+          "patching_rect": [
+            220,
+            120,
+            38,
+            46
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            176,
+            70,
+            38,
+            44
+          ],
+          "parameter_enable": 1,
+          "activedialcolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "activeneedlecolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "needlecolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.6
+          ],
+          "panelcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "tribordercolor": [
+            0.55,
+            0.95,
+            0.85,
+            0.3
+          ],
+          "tricolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_initial": [
+                28
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "HueMix",
+              "parameter_mmax": 100,
+              "parameter_mmin": 0,
+              "parameter_shortname": "Hue",
+              "parameter_type": 0,
+              "parameter_unitstyle": 1
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-axis",
+          "varname": "axis",
+          "maxclass": "live.tab",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "",
+            "",
+            ""
+          ],
+          "patching_rect": [
+            230,
+            122,
+            96,
+            20
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            222,
+            72,
+            148,
+            18
+          ],
+          "parameter_enable": 1,
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            0.42,
+            0.85,
+            1,
+            0.5
+          ],
+          "focuscolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "textoncolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "Edge",
+                "Side",
+                "Pitch"
+              ],
+              "parameter_initial": [
+                0
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "SortPath",
+              "parameter_shortname": "Path",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-key",
+          "varname": "key",
+          "maxclass": "live.tab",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "",
+            "",
+            ""
+          ],
+          "patching_rect": [
+            340,
+            122,
+            132,
+            20
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            222,
+            96,
+            148,
+            18
+          ],
+          "parameter_enable": 1,
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            0.42,
+            0.85,
+            1,
+            0.5
+          ],
+          "focuscolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "textoncolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "Lum",
+                "R",
+                "G",
+                "B",
+                "Hue",
+                "MIDI"
+              ],
+              "parameter_initial": [
+                5
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "SortKey",
+              "parameter_shortname": "Key",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-status",
+          "maxclass": "comment",
+          "fontname": "Arial Bold",
+          "fontsize": 8,
+          "numinlets": 1,
+          "numoutlets": 0,
+          "patching_rect": [
+            500,
+            118,
+            260,
+            18
+          ],
+          "text": "waiting for video",
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "presentation": 1,
+          "presentation_rect": [
+            238,
+            37,
+            136,
+            18
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-preview",
+          "maxclass": "jit.pwindow",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "jit_matrix",
+            ""
+          ],
+          "patching_rect": [
+            790,
+            30,
+            320,
+            180
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            384,
+            4,
+            240,
+            135
+          ],
+          "border": 0,
+          "fsaa": 1
+        }
+      },
+      {
+        "box": {
+          "id": "obj-plugin",
+          "maxclass": "newobj",
+          "text": "plugin~",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "signal",
+            "signal"
+          ],
+          "patching_rect": [
+            30,
+            230,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-plugout",
+          "maxclass": "newobj",
+          "text": "plugout~",
+          "numinlets": 2,
+          "numoutlets": 0,
+          "outlettype": [],
+          "patching_rect": [
+            30,
+            390,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-snapL",
+          "maxclass": "newobj",
+          "text": "snapshot~ 33",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            "float"
+          ],
+          "patching_rect": [
+            130,
+            230,
+            90,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-snapR",
+          "maxclass": "newobj",
+          "text": "snapshot~ 33",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            "float"
+          ],
+          "patching_rect": [
+            130,
+            270,
+            90,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-pakAudio",
+          "maxclass": "newobj",
+          "text": "pak 0. 0.",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            "list"
+          ],
+          "patching_rect": [
+            250,
+            250,
+            80,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-audioExpr",
+          "maxclass": "newobj",
+          "text": "expr min(1., (abs($f1)+abs($f2))*5.)",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            "float"
+          ],
+          "patching_rect": [
+            350,
+            250,
+            210,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-audioPrep",
+          "maxclass": "newobj",
+          "text": "prepend audio_level",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            580,
+            250,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busObserver",
+          "maxclass": "newobj",
+          "text": "live.observer this_device canonical_parent @property id",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            30,
+            470,
+            300,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busRouteId",
+          "maxclass": "newobj",
+          "text": "route id",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            ""
+          ],
+          "patching_rect": [
+            350,
+            470,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busReceive",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_midi",
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            30,
+            510,
+            140,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busUnpack",
+          "maxclass": "newobj",
+          "text": "unpack 0 0 0",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "int",
+            "int",
+            "int"
+          ],
+          "patching_rect": [
+            190,
+            510,
+            100,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busEq",
+          "maxclass": "newobj",
+          "text": "== 0",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            "int"
+          ],
+          "patching_rect": [
+            350,
+            510,
+            50,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busPack",
+          "maxclass": "newobj",
+          "text": "pack 0 0",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            "list"
+          ],
+          "patching_rect": [
+            310,
+            550,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-busGate",
+          "maxclass": "newobj",
+          "text": "gate 1 0",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            410,
+            550,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-midiPrep",
+          "maxclass": "newobj",
+          "text": "prepend midi_note",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            500,
+            550,
+            120,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-qmetro",
+          "maxclass": "newobj",
+          "text": "qmetro 66 @active 1",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            780,
+            250,
+            80,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-movie",
+          "maxclass": "newobj",
+          "text": "jit.movie @adapt 1 @autostart 1 @moviefile driving-at-night.mp4 @vol 0 @colormode argb @loop 1",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "jit_matrix",
+            ""
+          ],
+          "patching_rect": [
+            780,
+            300,
+            360,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-scale",
+          "maxclass": "newobj",
+          "text": "jit.matrix 4 char 240 135",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "jit_matrix",
+            ""
+          ],
+          "patching_rect": [
+            780,
+            345,
+            165,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-v8",
+          "maxclass": "newobj",
+          "text": "v8 midiVideoSort.js",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "jit_matrix",
+            ""
+          ],
+          "patching_rect": [
+            780,
+            390,
+            470,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-window",
+          "maxclass": "newobj",
+          "text": "jit.window midiVideoSort @visible 0 @floating 0 @size 960 540 @fsaa 1",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            ""
+          ],
+          "patching_rect": [
+            780,
+            440,
+            360,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-opendialog",
+          "maxclass": "newobj",
+          "text": "opendialog movie",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            ""
+          ],
+          "patching_rect": [
+            600,
+            110,
+            120,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-readPrep",
+          "maxclass": "newobj",
+          "text": "prepend read",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            740,
+            110,
+            90,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-defaultRead",
+          "maxclass": "message",
+          "text": "read driving-at-night.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            600,
+            150,
+            470,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-openMsg",
+          "maxclass": "message",
+          "text": "visible 1, floating 1, front",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            430,
+            72,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-fullPrep",
+          "maxclass": "newobj",
+          "text": "prepend fullscreen",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            430,
+            102,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-loadbang",
+          "maxclass": "newobj",
+          "text": "loadbang",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            30,
+            620,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-loadTrig",
+          "maxclass": "newobj",
+          "text": "t b b b b",
+          "numinlets": 1,
+          "numoutlets": 4,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            120,
+            620,
+            80,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-qmetroOn",
+          "maxclass": "message",
+          "text": "1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            600,
+            30,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-setwidth",
+          "maxclass": "message",
+          "text": "setwidth 860",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            630,
+            90,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-thisdevice",
+          "maxclass": "newobj",
+          "text": "live.thisdevice",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            340,
+            630,
+            100,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-loadDelay",
+          "maxclass": "newobj",
+          "text": "delay 450",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            660,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-openDelay",
+          "maxclass": "newobj",
+          "text": "delay 900",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            320,
+            660,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-playObs",
+          "maxclass": "newobj",
+          "text": "live.observer live_set @property is_playing",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            500,
+            620,
+            250,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-playRoute",
+          "maxclass": "newobj",
+          "text": "route is_playing",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            770,
+            620,
+            100,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-playSel",
+          "maxclass": "newobj",
+          "text": "sel 1 0",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            890,
+            620,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-startMovie",
+          "maxclass": "message",
+          "text": "start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            980,
+            600,
+            60,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-stopMovie",
+          "maxclass": "message",
+          "text": "stop",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            980,
+            630,
+            60,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-amountPrep",
+          "maxclass": "newobj",
+          "text": "prepend amount_pct",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            500,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-thresholdPrep",
+          "maxclass": "newobj",
+          "text": "prepend threshold_pct",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            530,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-lengthPrep",
+          "maxclass": "newobj",
+          "text": "prepend length_pct",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            560,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-huePrep",
+          "maxclass": "newobj",
+          "text": "prepend hue_pct",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            590,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-axisPrep",
+          "maxclass": "newobj",
+          "text": "prepend axis",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            620,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-keyPrep",
+          "maxclass": "newobj",
+          "text": "prepend sort_key",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            650,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-enablePrep",
+          "maxclass": "newobj",
+          "text": "prepend sort_enable",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            680,
+            130,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-sourceType",
+          "varname": "sourceType",
+          "maxclass": "live.tab",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "",
+            "",
+            ""
+          ],
+          "patching_rect": [
+            500,
+            122,
+            96,
+            20
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            304,
+            96,
+            66,
+            18
+          ],
+          "parameter_enable": 1,
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            0.42,
+            0.85,
+            1,
+            0.5
+          ],
+          "focuscolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "textoncolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "Gen",
+                "Video"
+              ],
+              "parameter_initial": [
+                1
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "VideoSource",
+              "parameter_shortname": "Source",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-sourceEqGen",
+          "maxclass": "newobj",
+          "text": "== 0",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            "int"
+          ],
+          "patching_rect": [
+            520,
+            520,
+            50,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-sourceEqVid",
+          "maxclass": "newobj",
+          "text": "== 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            "int"
+          ],
+          "patching_rect": [
+            520,
+            550,
+            50,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-noise",
+          "maxclass": "newobj",
+          "text": "jit.noise 4 char 240 135",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "jit_matrix",
+            ""
+          ],
+          "patching_rect": [
+            780,
+            215,
+            165,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-noiseGate",
+          "maxclass": "newobj",
+          "text": "gate 1 0",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            980,
+            215,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-movieGate",
+          "maxclass": "newobj",
+          "text": "gate 1 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            980,
+            345,
+            70,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-qmetroOff",
+          "maxclass": "message",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            920,
+            650,
+            30,
+            20
+          ],
+          "text": "0"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-readStartDelay",
+          "maxclass": "newobj",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            "bang"
+          ],
+          "patching_rect": [
+            1110,
+            150,
+            70,
+            22
+          ],
+          "text": "delay 120"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clearMidi",
+          "maxclass": "message",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            1060,
+            660,
+            70,
+            20
+          ],
+          "text": "clear_midi"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-closeMsg",
+          "maxclass": "message",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            430,
+            42,
+            230,
+            22
+          ],
+          "text": "fullscreen 0, visible 0, floating 0"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-openSel",
+          "maxclass": "newobj",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "bang",
+            "bang"
+          ],
+          "patching_rect": [
+            320,
+            72,
+            70,
+            22
+          ],
+          "text": "sel 0 1"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-decay",
+          "varname": "decay",
+          "maxclass": "live.dial",
+          "numinlets": 1,
+          "numoutlets": 2,
+          "outlettype": [
+            "",
+            "float"
+          ],
+          "patching_rect": [
+            170,
+            120,
+            38,
+            46
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            134,
+            70,
+            38,
+            44
+          ],
+          "parameter_enable": 1,
+          "activedialcolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "activeneedlecolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "needlecolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.6
+          ],
+          "panelcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "textcolor": [
+            0.85,
+            0.92,
+            0.98,
+            0.9
+          ],
+          "tribordercolor": [
+            0.55,
+            0.95,
+            0.85,
+            0.3
+          ],
+          "tricolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_initial": [
+                35
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "MidiDecay",
+              "parameter_mmax": 100,
+              "parameter_mmin": 0,
+              "parameter_shortname": "Decay",
+              "parameter_type": 0,
+              "parameter_unitstyle": 1
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-decayPrep",
+          "maxclass": "newobj",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            620,
+            130,
+            22
+          ],
+          "text": "prepend decay_pct"
+        }
+      },
+      {
+        "box": {
+          "id": "obj-preset",
+          "varname": "preset",
+          "maxclass": "live.tab",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "",
+            "",
+            ""
+          ],
+          "patching_rect": [
+            20,
+            190,
+            300,
+            20
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            8,
+            118,
+            362,
+            18
+          ],
+          "parameter_enable": 1,
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            0.42,
+            0.85,
+            1,
+            0.5
+          ],
+          "focuscolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "textoncolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "Default",
+                "Lines",
+                "Chroma",
+                "Beat",
+                "Glitch"
+              ],
+              "parameter_initial": [
+                0
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "Preset",
+              "parameter_shortname": "Preset",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetSel",
+          "maxclass": "newobj",
+          "text": "sel 0 1 2 3 4",
+          "numinlets": 1,
+          "numoutlets": 5,
+          "outlettype": [
+            "bang",
+            "bang",
+            "bang",
+            "bang",
+            "bang"
+          ],
+          "patching_rect": [
+            340,
+            190,
+            120,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetDefault",
+          "maxclass": "message",
+          "text": "72 40 74 35 22 0 0 5 1 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            480,
+            178,
+            180,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetLines",
+          "maxclass": "message",
+          "text": "82 34 92 22 10 0 0 0 1 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            480,
+            204,
+            180,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetChroma",
+          "maxclass": "message",
+          "text": "70 42 68 35 62 1 2 4 1 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            480,
+            230,
+            180,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetBeat",
+          "maxclass": "message",
+          "text": "90 30 78 8 16 3 2 5 1 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            480,
+            256,
+            180,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetGlitch",
+          "maxclass": "message",
+          "text": "96 24 94 12 68 5 1 3 1 1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            480,
+            282,
+            180,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-presetUnpack",
+          "maxclass": "newobj",
+          "text": "unpack 0 0 0 0 0 0 0 0 0 0",
+          "numinlets": 1,
+          "numoutlets": 10,
+          "outlettype": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int"
+          ],
+          "patching_rect": [
+            690,
+            190,
+            255,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clip",
+          "varname": "clip",
+          "maxclass": "live.tab",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "",
+            "",
+            ""
+          ],
+          "patching_rect": [
+            20,
+            222,
+            360,
+            20
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            8,
+            140,
+            362,
+            18
+          ],
+          "parameter_enable": 1,
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            0.42,
+            0.85,
+            1,
+            0.5
+          ],
+          "focuscolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "textoncolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "Drive",
+                "Ocean",
+                "City",
+                "Forest",
+                "Road",
+                "Beach",
+                "Glitter",
+                "Summer"
+              ],
+              "parameter_initial": [
+                0
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "ClipSelect",
+              "parameter_shortname": "Clip",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipSel",
+          "maxclass": "newobj",
+          "text": "sel 0 1 2 3 4 5 6 7",
+          "numinlets": 1,
+          "numoutlets": 8,
+          "outlettype": [
+            "bang",
+            "bang",
+            "bang",
+            "bang",
+            "bang",
+            "bang",
+            "bang",
+            "bang"
+          ],
+          "patching_rect": [
+            400,
+            222,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipVideoSource",
+          "maxclass": "message",
+          "text": "1",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            400,
+            250,
+            30,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipDrive",
+          "maxclass": "message",
+          "text": "read driving-at-night.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            218,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipOcean",
+          "maxclass": "message",
+          "text": "read coverr-ocean.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            242,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipCity",
+          "maxclass": "message",
+          "text": "read coverr-gloomy-city.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            266,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipForest",
+          "maxclass": "message",
+          "text": "read coverr-dark-forest.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            290,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipRoad",
+          "maxclass": "message",
+          "text": "read coverr-road-hills.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            314,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipBeach",
+          "maxclass": "message",
+          "text": "read coverr-beach-friends.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            338,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipGlitter",
+          "maxclass": "message",
+          "text": "read coverr-glitter.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            362,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-clipSummer",
+          "maxclass": "message",
+          "text": "read coverr-summer-sequence.mp4, start",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            590,
+            386,
+            255,
+            20
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-mode",
+          "varname": "mode",
+          "maxclass": "live.tab",
+          "numinlets": 1,
+          "numoutlets": 3,
+          "outlettype": [
+            "",
+            "",
+            ""
+          ],
+          "patching_rect": [
+            20,
+            252,
+            360,
+            20
+          ],
+          "presentation": 0,
+          "presentation_rect": [
+            8,
+            162,
+            362,
+            18
+          ],
+          "parameter_enable": 1,
+          "bgcolor": [
+            0.07,
+            0.1,
+            0.16,
+            1
+          ],
+          "bgoncolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "bordercolor": [
+            0.2,
+            0.3,
+            0.4,
+            0.6
+          ],
+          "focusbordercolor": [
+            0.42,
+            0.85,
+            1,
+            0.5
+          ],
+          "focuscolor": [
+            0.18,
+            0.3,
+            0.45,
+            1
+          ],
+          "textcolor": [
+            0.55,
+            0.65,
+            0.75,
+            0.85
+          ],
+          "textoncolor": [
+            0.55,
+            0.95,
+            0.85,
+            1
+          ],
+          "saved_attribute_attributes": {
+            "valueof": {
+              "parameter_enum": [
+                "Sort",
+                "Edge",
+                "Depth",
+                "Blocks",
+                "Echo",
+                "Melt"
+              ],
+              "parameter_initial": [
+                0
+              ],
+              "parameter_initial_enable": 1,
+              "parameter_longname": "EffectMode",
+              "parameter_shortname": "Mode",
+              "parameter_type": 2
+            }
+          }
+        }
+      },
+      {
+        "box": {
+          "id": "obj-modePrep",
+          "maxclass": "newobj",
+          "text": "prepend effect_mode",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            640,
+            710,
+            140,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-panelOpenMsg",
+          "maxclass": "message",
+          "text": "open",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            680,
+            72,
+            50,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-panelCloseMsg",
+          "maxclass": "message",
+          "text": "close",
+          "numinlets": 2,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            680,
+            42,
+            50,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-panelPcontrol",
+          "maxclass": "newobj",
+          "text": "pcontrol",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            "Patcher-Control"
+          ],
+          "patching_rect": [
+            750,
+            56,
+            62,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-panelVideoSend",
+          "maxclass": "newobj",
+          "text": "s midiVideoSort_panel_video",
+          "numinlets": 1,
+          "numoutlets": 0,
+          "outlettype": [],
+          "patching_rect": [
+            1260,
+            430,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-panelStatusSend",
+          "maxclass": "newobj",
+          "text": "s midiVideoSort_panel_status",
+          "numinlets": 1,
+          "numoutlets": 0,
+          "outlettype": [],
+          "patching_rect": [
+            1260,
+            468,
+            190,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-open",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_open",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            330,
+            170,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-load",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_load",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            360,
+            170,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-fullscreen",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_fullscreen",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            390,
+            195,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-enable",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_enable",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            420,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-amount",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_amount",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            450,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-threshold",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_threshold",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            480,
+            190,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-length",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_length",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            510,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-decay",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_decay",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            540,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-hue",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_hue",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            20,
+            570,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-axis",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_axis",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            450,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-key",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_key",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            480,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-source",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_source",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            510,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-preset",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_preset",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            540,
+            180,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-clip",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_clip",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            570,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-r-panel-mode",
+          "maxclass": "newobj",
+          "text": "r midiVideoSort_panel_mode",
+          "numinlets": 1,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "patching_rect": [
+            230,
+            600,
+            160,
+            22
+          ]
+        }
+      },
+      {
+        "box": {
+          "id": "obj-panelPatcher",
+          "maxclass": "newobj",
+          "text": "p midiVideoSortPanel",
+          "numinlets": 1,
+          "numoutlets": 0,
+          "patching_rect": [
+            840,
+            56,
+            150,
+            22
+          ],
+          "patcher": {
+            "fileversion": 1,
+            "appversion": {
+              "major": 9,
+              "minor": 1,
+              "revision": 4,
+              "architecture": "x64",
+              "modernui": 1
+            },
+            "classnamespace": "box",
+            "rect": [
+              140,
+              120,
+              1180,
+              680
+            ],
+            "openinpresentation": 1,
+            "openrect": [
+              0,
+              0,
+              1180,
+              680
+            ],
+            "openrectmode": 0,
+            "bgcolor": [
+              0.035,
+              0.052,
+              0.085,
+              1
+            ],
+            "default_fontsize": 10,
+            "default_fontname": "Arial Bold",
+            "gridsize": [
+              8,
+              8
+            ],
+            "title": "midiVideoSort Panel",
+            "boxes": [
+              {
+                "box": {
+                  "id": "panel-inlet",
+                  "maxclass": "inlet",
+                  "patching_rect": [
+                    8,
+                    8,
+                    25,
+                    25
+                  ],
+                  "index": 0,
+                  "hidden": 1
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-loadbang",
+                  "maxclass": "newobj",
+                  "text": "loadbang",
+                  "patching_rect": [
+                    20,
+                    610,
+                    60,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-window-settings",
+                  "maxclass": "message",
+                  "text": "presentation 1, title midiVideoSort Controls, topmost 1",
+                  "patching_rect": [
+                    92,
+                    610,
+                    310,
+                    22
+                  ],
+                  "numinlets": 2,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-thispatcher",
+                  "maxclass": "newobj",
+                  "text": "thispatcher",
+                  "patching_rect": [
+                    420,
+                    610,
+                    80,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    ""
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-title",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    16,
+                    14,
+                    160,
+                    18
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    16,
+                    14,
+                    160,
+                    18
+                  ],
+                  "text": "midiVideoSort",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 16
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-subtitle",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    172,
+                    18,
+                    390,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    172,
+                    18,
+                    390,
+                    14
+                  ],
+                  "text": "boundary video instrument",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.9
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-close",
+                  "maxclass": "live.text",
+                  "patching_rect": [
+                    1048,
+                    14,
+                    112,
+                    24
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    1048,
+                    14,
+                    112,
+                    24
+                  ],
+                  "mode": 0,
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ],
+                  "parameter_enable": 0,
+                  "text": "Close",
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    0.5
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "textoncolor": [
+                    0.05,
+                    0.07,
+                    0.11,
+                    1
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-r-video",
+                  "maxclass": "newobj",
+                  "text": "r midiVideoSort_panel_video",
+                  "patching_rect": [
+                    16,
+                    520,
+                    180,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-video",
+                  "maxclass": "jit.pwindow",
+                  "patching_rect": [
+                    16,
+                    48,
+                    832,
+                    468
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    16,
+                    48,
+                    832,
+                    468
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    ""
+                  ],
+                  "border": 0
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-status",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    16,
+                    528,
+                    832,
+                    18
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    16,
+                    528,
+                    832,
+                    18
+                  ],
+                  "text": "waiting for video",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-r-status",
+                  "maxclass": "newobj",
+                  "text": "r midiVideoSort_panel_status",
+                  "patching_rect": [
+                    210,
+                    520,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-load",
+                  "maxclass": "live.text",
+                  "patching_rect": [
+                    872,
+                    48,
+                    88,
+                    24
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    48,
+                    88,
+                    24
+                  ],
+                  "mode": 0,
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ],
+                  "parameter_enable": 0,
+                  "text": "Load Video",
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    0.5
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "textoncolor": [
+                    0.05,
+                    0.07,
+                    0.11,
+                    1
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-fullscreen",
+                  "maxclass": "live.text",
+                  "patching_rect": [
+                    970,
+                    48,
+                    88,
+                    24
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    970,
+                    48,
+                    88,
+                    24
+                  ],
+                  "mode": 1,
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ],
+                  "parameter_enable": 0,
+                  "text": "Fullscreen",
+                  "texton": "Fullscreen",
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    0.5
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "textoncolor": [
+                    0.05,
+                    0.07,
+                    0.11,
+                    1
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-enable",
+                  "maxclass": "live.text",
+                  "patching_rect": [
+                    1068,
+                    48,
+                    92,
+                    24
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    1068,
+                    48,
+                    92,
+                    24
+                  ],
+                  "mode": 1,
+                  "numinlets": 1,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ],
+                  "parameter_enable": 0,
+                  "text": "Effect On",
+                  "texton": "Effect On",
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    1,
+                    0.65,
+                    0.35,
+                    0.5
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "textoncolor": [
+                    0.05,
+                    0.07,
+                    0.11,
+                    1
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-dial-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    88,
+                    100,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    88,
+                    100,
+                    14
+                  ],
+                  "text": "Shape",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-amount",
+                  "maxclass": "live.dial",
+                  "patching_rect": [
+                    872,
+                    108,
+                    50,
+                    56
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    108,
+                    50,
+                    56
+                  ],
+                  "varname": "panel_amount",
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    "float"
+                  ],
+                  "parameter_enable": 1,
+                  "annotation": "Amount",
+                  "activedialcolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "activeneedlecolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "needlecolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.6
+                  ],
+                  "panelcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "tribordercolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    0.3
+                  ],
+                  "tricolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_initial": [
+                        72
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelAmount",
+                      "parameter_shortname": "Amount",
+                      "parameter_mmin": 0,
+                      "parameter_mmax": 100,
+                      "parameter_type": 0,
+                      "parameter_unitstyle": 1
+                    }
+                  }
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-threshold",
+                  "maxclass": "live.dial",
+                  "patching_rect": [
+                    932,
+                    108,
+                    50,
+                    56
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    932,
+                    108,
+                    50,
+                    56
+                  ],
+                  "varname": "panel_threshold",
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    "float"
+                  ],
+                  "parameter_enable": 1,
+                  "annotation": "Threshold",
+                  "activedialcolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "activeneedlecolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "needlecolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.6
+                  ],
+                  "panelcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "tribordercolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    0.3
+                  ],
+                  "tricolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_initial": [
+                        48
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelThresh",
+                      "parameter_shortname": "Thresh",
+                      "parameter_mmin": 0,
+                      "parameter_mmax": 100,
+                      "parameter_type": 0,
+                      "parameter_unitstyle": 1
+                    }
+                  }
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-length",
+                  "maxclass": "live.dial",
+                  "patching_rect": [
+                    992,
+                    108,
+                    50,
+                    56
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    992,
+                    108,
+                    50,
+                    56
+                  ],
+                  "varname": "panel_length",
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    "float"
+                  ],
+                  "parameter_enable": 1,
+                  "annotation": "Length",
+                  "activedialcolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "activeneedlecolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "needlecolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.6
+                  ],
+                  "panelcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "tribordercolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    0.3
+                  ],
+                  "tricolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_initial": [
+                        58
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelLength",
+                      "parameter_shortname": "Length",
+                      "parameter_mmin": 0,
+                      "parameter_mmax": 100,
+                      "parameter_type": 0,
+                      "parameter_unitstyle": 1
+                    }
+                  }
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-decay",
+                  "maxclass": "live.dial",
+                  "patching_rect": [
+                    1052,
+                    108,
+                    50,
+                    56
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    1052,
+                    108,
+                    50,
+                    56
+                  ],
+                  "varname": "panel_decay",
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    "float"
+                  ],
+                  "parameter_enable": 1,
+                  "annotation": "Decay",
+                  "activedialcolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "activeneedlecolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "needlecolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.6
+                  ],
+                  "panelcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "tribordercolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    0.3
+                  ],
+                  "tricolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_initial": [
+                        35
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelDecay",
+                      "parameter_shortname": "Decay",
+                      "parameter_mmin": 0,
+                      "parameter_mmax": 100,
+                      "parameter_type": 0,
+                      "parameter_unitstyle": 1
+                    }
+                  }
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-hue",
+                  "maxclass": "live.dial",
+                  "patching_rect": [
+                    1110,
+                    108,
+                    50,
+                    56
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    1110,
+                    108,
+                    50,
+                    56
+                  ],
+                  "varname": "panel_hue",
+                  "numinlets": 1,
+                  "numoutlets": 2,
+                  "outlettype": [
+                    "",
+                    "float"
+                  ],
+                  "parameter_enable": 1,
+                  "annotation": "Hue",
+                  "activedialcolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "activeneedlecolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "needlecolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.6
+                  ],
+                  "panelcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "textcolor": [
+                    0.85,
+                    0.92,
+                    0.98,
+                    0.9
+                  ],
+                  "tribordercolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    0.3
+                  ],
+                  "tricolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_initial": [
+                        28
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelHue",
+                      "parameter_shortname": "Hue",
+                      "parameter_mmin": 0,
+                      "parameter_mmax": 100,
+                      "parameter_type": 0,
+                      "parameter_unitstyle": 1
+                    }
+                  }
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-mode-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    190,
+                    80,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    190,
+                    80,
+                    14
+                  ],
+                  "text": "Mode",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-mode",
+                  "maxclass": "live.tab",
+                  "patching_rect": [
+                    872,
+                    210,
+                    288,
+                    26
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    210,
+                    288,
+                    26
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 3,
+                  "outlettype": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "parameter_enable": 1,
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_enum": [
+                        "Sort",
+                        "Edge",
+                        "Depth",
+                        "Blocks",
+                        "Echo",
+                        "Melt"
+                      ],
+                      "parameter_initial": [
+                        0
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelMode",
+                      "parameter_shortname": "Mode",
+                      "parameter_type": 2
+                    }
+                  },
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    0.42,
+                    0.85,
+                    1,
+                    0.5
+                  ],
+                  "focuscolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.85
+                  ],
+                  "textoncolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "varname": "panel_mode"
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-preset-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    252,
+                    80,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    252,
+                    80,
+                    14
+                  ],
+                  "text": "Preset",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-preset",
+                  "maxclass": "live.tab",
+                  "patching_rect": [
+                    872,
+                    272,
+                    288,
+                    26
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    272,
+                    288,
+                    26
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 3,
+                  "outlettype": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "parameter_enable": 1,
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_enum": [
+                        "Default",
+                        "Lines",
+                        "Chroma",
+                        "Beat",
+                        "Glitch"
+                      ],
+                      "parameter_initial": [
+                        0
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelPreset",
+                      "parameter_shortname": "Preset",
+                      "parameter_type": 2
+                    }
+                  },
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    0.42,
+                    0.85,
+                    1,
+                    0.5
+                  ],
+                  "focuscolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.85
+                  ],
+                  "textoncolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "varname": "panel_preset"
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-clip-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    314,
+                    80,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    314,
+                    80,
+                    14
+                  ],
+                  "text": "Clip",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-clip",
+                  "maxclass": "live.tab",
+                  "patching_rect": [
+                    872,
+                    334,
+                    288,
+                    26
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    334,
+                    288,
+                    26
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 3,
+                  "outlettype": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "parameter_enable": 1,
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_enum": [
+                        "Drive",
+                        "Ocean",
+                        "City",
+                        "Forest",
+                        "Road",
+                        "Beach",
+                        "Glitter",
+                        "Summer"
+                      ],
+                      "parameter_initial": [
+                        0
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelClip",
+                      "parameter_shortname": "Clip",
+                      "parameter_type": 2
+                    }
+                  },
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    0.42,
+                    0.85,
+                    1,
+                    0.5
+                  ],
+                  "focuscolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.85
+                  ],
+                  "textoncolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "varname": "panel_clip"
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-axis-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    386,
+                    80,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    386,
+                    80,
+                    14
+                  ],
+                  "text": "Path",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-axis",
+                  "maxclass": "live.tab",
+                  "patching_rect": [
+                    872,
+                    406,
+                    288,
+                    26
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    406,
+                    288,
+                    26
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 3,
+                  "outlettype": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "parameter_enable": 1,
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_enum": [
+                        "Edge",
+                        "Side",
+                        "Pitch"
+                      ],
+                      "parameter_initial": [
+                        0
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelPath",
+                      "parameter_shortname": "Path",
+                      "parameter_type": 2
+                    }
+                  },
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    0.42,
+                    0.85,
+                    1,
+                    0.5
+                  ],
+                  "focuscolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.85
+                  ],
+                  "textoncolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "varname": "panel_axis"
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-key-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    448,
+                    80,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    448,
+                    80,
+                    14
+                  ],
+                  "text": "Key",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-key",
+                  "maxclass": "live.tab",
+                  "patching_rect": [
+                    872,
+                    468,
+                    288,
+                    26
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    468,
+                    288,
+                    26
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 3,
+                  "outlettype": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "parameter_enable": 1,
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_enum": [
+                        "Lum",
+                        "R",
+                        "G",
+                        "B",
+                        "Hue",
+                        "MIDI"
+                      ],
+                      "parameter_initial": [
+                        5
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelKey",
+                      "parameter_shortname": "Key",
+                      "parameter_type": 2
+                    }
+                  },
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    0.42,
+                    0.85,
+                    1,
+                    0.5
+                  ],
+                  "focuscolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.85
+                  ],
+                  "textoncolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "varname": "panel_key"
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-source-label",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    510,
+                    80,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    510,
+                    80,
+                    14
+                  ],
+                  "text": "Source",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.68,
+                    0.78,
+                    0.9,
+                    0.95
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-source",
+                  "maxclass": "live.tab",
+                  "patching_rect": [
+                    872,
+                    530,
+                    288,
+                    26
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    872,
+                    530,
+                    288,
+                    26
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 3,
+                  "outlettype": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "parameter_enable": 1,
+                  "saved_attribute_attributes": {
+                    "valueof": {
+                      "parameter_enum": [
+                        "Gen",
+                        "Video"
+                      ],
+                      "parameter_initial": [
+                        1
+                      ],
+                      "parameter_initial_enable": 1,
+                      "parameter_longname": "PanelSource",
+                      "parameter_shortname": "Source",
+                      "parameter_type": 2
+                    }
+                  },
+                  "bgcolor": [
+                    0.07,
+                    0.1,
+                    0.16,
+                    1
+                  ],
+                  "bgoncolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "bordercolor": [
+                    0.2,
+                    0.3,
+                    0.4,
+                    0.6
+                  ],
+                  "focusbordercolor": [
+                    0.42,
+                    0.85,
+                    1,
+                    0.5
+                  ],
+                  "focuscolor": [
+                    0.18,
+                    0.3,
+                    0.45,
+                    1
+                  ],
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.85
+                  ],
+                  "textoncolor": [
+                    0.55,
+                    0.95,
+                    0.85,
+                    1
+                  ],
+                  "varname": "panel_source"
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-note",
+                  "maxclass": "comment",
+                  "patching_rect": [
+                    872,
+                    528,
+                    288,
+                    34
+                  ],
+                  "presentation": 0,
+                  "presentation_rect": [
+                    872,
+                    528,
+                    288,
+                    34
+                  ],
+                  "text": "",
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "textcolor": [
+                    0.55,
+                    0.65,
+                    0.75,
+                    0.9
+                  ],
+                  "fontname": "Arial Bold",
+                  "fontsize": 10
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-close-zero",
+                  "maxclass": "message",
+                  "text": "0",
+                  "patching_rect": [
+                    1048,
+                    578,
+                    32,
+                    20
+                  ],
+                  "numinlets": 2,
+                  "numoutlets": 1,
+                  "outlettype": [
+                    ""
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-open",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_open",
+                  "patching_rect": [
+                    1090,
+                    578,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-load",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_load",
+                  "patching_rect": [
+                    872,
+                    578,
+                    185,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-fullscreen",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_fullscreen",
+                  "patching_rect": [
+                    872,
+                    606,
+                    210,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-enable",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_enable",
+                  "patching_rect": [
+                    872,
+                    634,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-amount",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_amount",
+                  "patching_rect": [
+                    520,
+                    558,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-threshold",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_threshold",
+                  "patching_rect": [
+                    520,
+                    582,
+                    205,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-length",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_length",
+                  "patching_rect": [
+                    520,
+                    606,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-decay",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_decay",
+                  "patching_rect": [
+                    520,
+                    630,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-hue",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_hue",
+                  "patching_rect": [
+                    520,
+                    654,
+                    170,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-mode",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_mode",
+                  "patching_rect": [
+                    704,
+                    558,
+                    180,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-preset",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_preset",
+                  "patching_rect": [
+                    704,
+                    582,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-clip",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_clip",
+                  "patching_rect": [
+                    704,
+                    606,
+                    170,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-axis",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_axis",
+                  "patching_rect": [
+                    704,
+                    630,
+                    170,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-key",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_key",
+                  "patching_rect": [
+                    704,
+                    654,
+                    160,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-s-source",
+                  "maxclass": "newobj",
+                  "text": "s midiVideoSort_panel_source",
+                  "patching_rect": [
+                    872,
+                    562,
+                    190,
+                    22
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "outlettype": []
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-amount-text",
+                  "maxclass": "comment",
+                  "text": "Amount",
+                  "patching_rect": [
+                    866,
+                    166,
+                    62,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    866,
+                    166,
+                    62,
+                    14
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "fontname": "Arial Bold",
+                  "fontsize": 9,
+                  "textjustification": 1,
+                  "textcolor": [
+                    0.72,
+                    0.82,
+                    0.9,
+                    0.95
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-threshold-text",
+                  "maxclass": "comment",
+                  "text": "Thresh",
+                  "patching_rect": [
+                    926,
+                    166,
+                    62,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    926,
+                    166,
+                    62,
+                    14
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "fontname": "Arial Bold",
+                  "fontsize": 9,
+                  "textjustification": 1,
+                  "textcolor": [
+                    0.72,
+                    0.82,
+                    0.9,
+                    0.95
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-length-text",
+                  "maxclass": "comment",
+                  "text": "Length",
+                  "patching_rect": [
+                    986,
+                    166,
+                    62,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    986,
+                    166,
+                    62,
+                    14
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "fontname": "Arial Bold",
+                  "fontsize": 9,
+                  "textjustification": 1,
+                  "textcolor": [
+                    0.72,
+                    0.82,
+                    0.9,
+                    0.95
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-decay-text",
+                  "maxclass": "comment",
+                  "text": "Decay",
+                  "patching_rect": [
+                    1046,
+                    166,
+                    62,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    1046,
+                    166,
+                    62,
+                    14
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "fontname": "Arial Bold",
+                  "fontsize": 9,
+                  "textjustification": 1,
+                  "textcolor": [
+                    0.72,
+                    0.82,
+                    0.9,
+                    0.95
+                  ]
+                }
+              },
+              {
+                "box": {
+                  "id": "panel-hue-text",
+                  "maxclass": "comment",
+                  "text": "Hue",
+                  "patching_rect": [
+                    1104,
+                    166,
+                    62,
+                    14
+                  ],
+                  "presentation": 1,
+                  "presentation_rect": [
+                    1104,
+                    166,
+                    62,
+                    14
+                  ],
+                  "numinlets": 1,
+                  "numoutlets": 0,
+                  "fontname": "Arial Bold",
+                  "fontsize": 9,
+                  "textjustification": 1,
+                  "textcolor": [
+                    0.72,
+                    0.82,
+                    0.9,
+                    0.95
+                  ]
+                }
+              }
+            ],
+            "lines": [
+              {
+                "patchline": {
+                  "source": [
+                    "panel-loadbang",
+                    0
+                  ],
+                  "destination": [
+                    "panel-window-settings",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-window-settings",
+                    0
+                  ],
+                  "destination": [
+                    "panel-thispatcher",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-r-video",
+                    0
+                  ],
+                  "destination": [
+                    "panel-video",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-r-status",
+                    0
+                  ],
+                  "destination": [
+                    "panel-status",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-close",
+                    0
+                  ],
+                  "destination": [
+                    "panel-close-zero",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-close-zero",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-open",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-load",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-load",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-fullscreen",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-fullscreen",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-enable",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-enable",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-amount",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-amount",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-threshold",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-threshold",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-length",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-length",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-decay",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-decay",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-hue",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-hue",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-mode",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-mode",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-preset",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-preset",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-clip",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-clip",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-axis",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-axis",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-key",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-key",
+                    0
+                  ]
+                }
+              },
+              {
+                "patchline": {
+                  "source": [
+                    "panel-source",
+                    0
+                  ],
+                  "destination": [
+                    "panel-s-source",
+                    0
+                  ]
+                }
+              }
+            ],
+            "parameters": {
+              "panel-amount": [
+                "PanelAmount",
+                "Amount",
+                0
+              ],
+              "panel-threshold": [
+                "PanelThreshold",
+                "Thresh",
+                0
+              ],
+              "panel-length": [
+                "PanelLength",
+                "Length",
+                0
+              ],
+              "panel-decay": [
+                "PanelDecay",
+                "Decay",
+                0
+              ],
+              "panel-hue": [
+                "PanelHue",
+                "Hue",
+                0
+              ],
+              "panel-mode": [
+                "PanelMode",
+                "Mode",
+                0
+              ],
+              "panel-preset": [
+                "PanelPreset",
+                "Preset",
+                0
+              ],
+              "panel-clip": [
+                "PanelClip",
+                "Clip",
+                0
+              ],
+              "panel-axis": [
+                "PanelPath",
+                "Path",
+                0
+              ],
+              "panel-key": [
+                "PanelKey",
+                "Key",
+                0
+              ],
+              "panel-source": [
+                "PanelSource",
+                "Source",
+                0
+              ],
+              "panel-fullscreen": [
+                "PanelFullscreen",
+                "Full",
+                0
+              ],
+              "panel-enable": [
+                "PanelEnable",
+                "Effect",
+                0
+              ],
+              "inherited_shortname": 1
+            }
+          }
+        }
+      }
+    ],
+    "lines": [
+      {
+        "patchline": {
+          "source": [
+            "obj-plugin",
+            0
+          ],
+          "destination": [
+            "obj-plugout",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-plugin",
+            1
+          ],
+          "destination": [
+            "obj-plugout",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-plugin",
+            0
+          ],
+          "destination": [
+            "obj-snapL",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-plugin",
+            1
+          ],
+          "destination": [
+            "obj-snapR",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-snapL",
+            0
+          ],
+          "destination": [
+            "obj-pakAudio",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-snapR",
+            0
+          ],
+          "destination": [
+            "obj-pakAudio",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-pakAudio",
+            0
+          ],
+          "destination": [
+            "obj-audioExpr",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-audioExpr",
+            0
+          ],
+          "destination": [
+            "obj-audioPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-audioPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busObserver",
+            0
+          ],
+          "destination": [
+            "obj-busRouteId",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busRouteId",
+            0
+          ],
+          "destination": [
+            "obj-busEq",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busReceive",
+            0
+          ],
+          "destination": [
+            "obj-busUnpack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busUnpack",
+            0
+          ],
+          "destination": [
+            "obj-busPack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busUnpack",
+            1
+          ],
+          "destination": [
+            "obj-busPack",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busUnpack",
+            2
+          ],
+          "destination": [
+            "obj-busEq",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busEq",
+            0
+          ],
+          "destination": [
+            "obj-busGate",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busPack",
+            0
+          ],
+          "destination": [
+            "obj-busGate",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-busGate",
+            0
+          ],
+          "destination": [
+            "obj-midiPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-midiPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-qmetro",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-movie",
+            0
+          ],
+          "destination": [
+            "obj-scale",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-v8",
+            0
+          ],
+          "destination": [
+            "obj-preview",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-v8",
+            0
+          ],
+          "destination": [
+            "obj-window",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-v8",
+            1
+          ],
+          "destination": [
+            "obj-status",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-opendialog",
+            0
+          ],
+          "destination": [
+            "obj-readPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-readPrep",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-defaultRead",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-openMsg",
+            0
+          ],
+          "destination": [
+            "obj-window",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-fullscreen",
+            0
+          ],
+          "destination": [
+            "obj-fullPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-fullPrep",
+            0
+          ],
+          "destination": [
+            "obj-window",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-amount",
+            0
+          ],
+          "destination": [
+            "obj-amountPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-amountPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-threshold",
+            0
+          ],
+          "destination": [
+            "obj-thresholdPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-thresholdPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-length",
+            0
+          ],
+          "destination": [
+            "obj-lengthPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-lengthPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-hue",
+            0
+          ],
+          "destination": [
+            "obj-huePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-huePrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-axis",
+            0
+          ],
+          "destination": [
+            "obj-axisPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-axisPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-key",
+            0
+          ],
+          "destination": [
+            "obj-keyPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-keyPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-enable",
+            0
+          ],
+          "destination": [
+            "obj-enablePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-enablePrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadbang",
+            0
+          ],
+          "destination": [
+            "obj-loadTrig",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-qmetroOn",
+            0
+          ],
+          "destination": [
+            "obj-qmetro",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadTrig",
+            1
+          ],
+          "destination": [
+            "obj-setwidth",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-setwidth",
+            0
+          ],
+          "destination": [
+            "obj-thisdevice",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadDelay",
+            0
+          ],
+          "destination": [
+            "obj-defaultRead",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-playObs",
+            0
+          ],
+          "destination": [
+            "obj-playRoute",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-playRoute",
+            0
+          ],
+          "destination": [
+            "obj-playSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-playSel",
+            0
+          ],
+          "destination": [
+            "obj-startMovie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-playSel",
+            1
+          ],
+          "destination": [
+            "obj-stopMovie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-startMovie",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-stopMovie",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadvideo",
+            0
+          ],
+          "destination": [
+            "obj-opendialog",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-qmetro",
+            0
+          ],
+          "destination": [
+            "obj-snapL",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-qmetro",
+            0
+          ],
+          "destination": [
+            "obj-snapR",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-sourceType",
+            0
+          ],
+          "destination": [
+            "obj-sourceEqGen",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-sourceType",
+            0
+          ],
+          "destination": [
+            "obj-sourceEqVid",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-sourceEqGen",
+            0
+          ],
+          "destination": [
+            "obj-noiseGate",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-sourceEqVid",
+            0
+          ],
+          "destination": [
+            "obj-movieGate",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-qmetro",
+            0
+          ],
+          "destination": [
+            "obj-noise",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-noise",
+            0
+          ],
+          "destination": [
+            "obj-noiseGate",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-noiseGate",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-scale",
+            0
+          ],
+          "destination": [
+            "obj-movieGate",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-movieGate",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadbang",
+            0
+          ],
+          "destination": [
+            "obj-qmetroOn",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadbang",
+            0
+          ],
+          "destination": [
+            "obj-loadDelay",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-loadvideo",
+            0
+          ],
+          "destination": [
+            "obj-qmetroOn",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-opendialog",
+            0
+          ],
+          "destination": [
+            "obj-readStartDelay",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-readStartDelay",
+            0
+          ],
+          "destination": [
+            "obj-startMovie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-playSel",
+            1
+          ],
+          "destination": [
+            "obj-clearMidi",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clearMidi",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-open",
+            0
+          ],
+          "destination": [
+            "obj-openSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-openSel",
+            0
+          ],
+          "destination": [
+            "obj-closeMsg",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-openSel",
+            1
+          ],
+          "destination": [
+            "obj-qmetroOn",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-openSel",
+            1
+          ],
+          "destination": [
+            "obj-startMovie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-closeMsg",
+            0
+          ],
+          "destination": [
+            "obj-window",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-decay",
+            0
+          ],
+          "destination": [
+            "obj-decayPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-decayPrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-preset",
+            0
+          ],
+          "destination": [
+            "obj-presetSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetSel",
+            0
+          ],
+          "destination": [
+            "obj-presetDefault",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetDefault",
+            0
+          ],
+          "destination": [
+            "obj-presetUnpack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetSel",
+            1
+          ],
+          "destination": [
+            "obj-presetLines",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetLines",
+            0
+          ],
+          "destination": [
+            "obj-presetUnpack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetSel",
+            2
+          ],
+          "destination": [
+            "obj-presetChroma",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetChroma",
+            0
+          ],
+          "destination": [
+            "obj-presetUnpack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetSel",
+            3
+          ],
+          "destination": [
+            "obj-presetBeat",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetBeat",
+            0
+          ],
+          "destination": [
+            "obj-presetUnpack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetSel",
+            4
+          ],
+          "destination": [
+            "obj-presetGlitch",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetGlitch",
+            0
+          ],
+          "destination": [
+            "obj-presetUnpack",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            0
+          ],
+          "destination": [
+            "obj-amount",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            0
+          ],
+          "destination": [
+            "obj-amountPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            1
+          ],
+          "destination": [
+            "obj-threshold",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            1
+          ],
+          "destination": [
+            "obj-thresholdPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            2
+          ],
+          "destination": [
+            "obj-length",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            2
+          ],
+          "destination": [
+            "obj-lengthPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            3
+          ],
+          "destination": [
+            "obj-decay",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            3
+          ],
+          "destination": [
+            "obj-decayPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            4
+          ],
+          "destination": [
+            "obj-hue",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            4
+          ],
+          "destination": [
+            "obj-huePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clip",
+            0
+          ],
+          "destination": [
+            "obj-clipSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clip",
+            0
+          ],
+          "destination": [
+            "obj-clipVideoSource",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipVideoSource",
+            0
+          ],
+          "destination": [
+            "obj-sourceType",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipVideoSource",
+            0
+          ],
+          "destination": [
+            "obj-sourceEqGen",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipVideoSource",
+            0
+          ],
+          "destination": [
+            "obj-sourceEqVid",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            0
+          ],
+          "destination": [
+            "obj-clipDrive",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipDrive",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            1
+          ],
+          "destination": [
+            "obj-clipOcean",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipOcean",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            2
+          ],
+          "destination": [
+            "obj-clipCity",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipCity",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            3
+          ],
+          "destination": [
+            "obj-clipForest",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipForest",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            4
+          ],
+          "destination": [
+            "obj-clipRoad",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipRoad",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            5
+          ],
+          "destination": [
+            "obj-clipBeach",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipBeach",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            6
+          ],
+          "destination": [
+            "obj-clipGlitter",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipGlitter",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSel",
+            7
+          ],
+          "destination": [
+            "obj-clipSummer",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-clipSummer",
+            0
+          ],
+          "destination": [
+            "obj-movie",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-mode",
+            0
+          ],
+          "destination": [
+            "obj-modePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-modePrep",
+            0
+          ],
+          "destination": [
+            "obj-v8",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            5
+          ],
+          "destination": [
+            "obj-mode",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            5
+          ],
+          "destination": [
+            "obj-modePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            6
+          ],
+          "destination": [
+            "obj-axis",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            6
+          ],
+          "destination": [
+            "obj-axisPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            7
+          ],
+          "destination": [
+            "obj-key",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            7
+          ],
+          "destination": [
+            "obj-keyPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            8
+          ],
+          "destination": [
+            "obj-sourceType",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            8
+          ],
+          "destination": [
+            "obj-sourceEqGen",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            8
+          ],
+          "destination": [
+            "obj-sourceEqVid",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            9
+          ],
+          "destination": [
+            "obj-enable",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-presetUnpack",
+            9
+          ],
+          "destination": [
+            "obj-enablePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-open",
+            0
+          ],
+          "destination": [
+            "obj-open",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-load",
+            0
+          ],
+          "destination": [
+            "obj-opendialog",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-fullscreen",
+            0
+          ],
+          "destination": [
+            "obj-fullscreen",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-enable",
+            0
+          ],
+          "destination": [
+            "obj-enable",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-amount",
+            0
+          ],
+          "destination": [
+            "obj-amount",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-threshold",
+            0
+          ],
+          "destination": [
+            "obj-threshold",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-length",
+            0
+          ],
+          "destination": [
+            "obj-length",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-decay",
+            0
+          ],
+          "destination": [
+            "obj-decay",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-hue",
+            0
+          ],
+          "destination": [
+            "obj-hue",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-axis",
+            0
+          ],
+          "destination": [
+            "obj-axis",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-key",
+            0
+          ],
+          "destination": [
+            "obj-key",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-source",
+            0
+          ],
+          "destination": [
+            "obj-sourceType",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-preset",
+            0
+          ],
+          "destination": [
+            "obj-preset",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-clip",
+            0
+          ],
+          "destination": [
+            "obj-clip",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-mode",
+            0
+          ],
+          "destination": [
+            "obj-mode",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-load",
+            0
+          ],
+          "destination": [
+            "obj-qmetroOn",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-openSel",
+            1
+          ],
+          "destination": [
+            "obj-panelOpenMsg",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-openSel",
+            0
+          ],
+          "destination": [
+            "obj-panelCloseMsg",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-panelOpenMsg",
+            0
+          ],
+          "destination": [
+            "obj-panelPcontrol",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-panelCloseMsg",
+            0
+          ],
+          "destination": [
+            "obj-panelPcontrol",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-panelPcontrol",
+            0
+          ],
+          "destination": [
+            "obj-panelPatcher",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-v8",
+            0
+          ],
+          "destination": [
+            "obj-panelVideoSend",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-v8",
+            1
+          ],
+          "destination": [
+            "obj-panelStatusSend",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-open",
+            0
+          ],
+          "destination": [
+            "obj-openSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-fullscreen",
+            0
+          ],
+          "destination": [
+            "obj-fullPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-enable",
+            0
+          ],
+          "destination": [
+            "obj-enablePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-amount",
+            0
+          ],
+          "destination": [
+            "obj-amountPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-threshold",
+            0
+          ],
+          "destination": [
+            "obj-thresholdPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-length",
+            0
+          ],
+          "destination": [
+            "obj-lengthPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-decay",
+            0
+          ],
+          "destination": [
+            "obj-decayPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-hue",
+            0
+          ],
+          "destination": [
+            "obj-huePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-axis",
+            0
+          ],
+          "destination": [
+            "obj-axisPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-key",
+            0
+          ],
+          "destination": [
+            "obj-keyPrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-mode",
+            0
+          ],
+          "destination": [
+            "obj-modePrep",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-preset",
+            0
+          ],
+          "destination": [
+            "obj-presetSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-clip",
+            0
+          ],
+          "destination": [
+            "obj-clipSel",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-clip",
+            0
+          ],
+          "destination": [
+            "obj-clipVideoSource",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-source",
+            0
+          ],
+          "destination": [
+            "obj-sourceEqGen",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "obj-r-panel-source",
+            0
+          ],
+          "destination": [
+            "obj-sourceEqVid",
+            0
+          ]
+        }
+      }
+    ],
+    "parameters": {
+      "obj-fullscreen": [
+        "Fullscreen",
+        "Full",
+        0
+      ],
+      "obj-enable": [
+        "SortEnable",
+        "Sort",
+        0
+      ],
+      "obj-amount": [
+        "SortAmount",
+        "Amount",
+        0
+      ],
+      "obj-threshold": [
+        "SortThreshold",
+        "Thresh",
+        0
+      ],
+      "obj-length": [
+        "LengthReach",
+        "Length",
+        0
+      ],
+      "obj-hue": [
+        "HueMix",
+        "Hue",
+        0
+      ],
+      "obj-axis": [
+        "SortPath",
+        "Path",
+        0
+      ],
+      "obj-key": [
+        "SortKey",
+        "Key",
+        0
+      ],
+      "parameterbanks": {
+        "0": {
+          "index": 0,
+          "name": "Sort",
+          "parameters": [
+            "Preset",
+            "EffectMode",
+            "SortAmount",
+            "SortThreshold",
+            "LengthReach",
+            "MidiDecay",
+            "HueMix",
+            "SortPath"
+          ]
+        },
+        "1": {
+          "index": 1,
+          "name": "Video",
+          "parameters": [
+            "ClipSelect",
+            "SortKey",
+            "SortEnable",
+            "VideoSource"
+          ]
+        }
+      },
+      "inherited_shortname": 1,
+      "obj-sourceType": [
+        "VideoSource",
+        "Source",
+        0
+      ],
+      "obj-decay": [
+        "MidiDecay",
+        "Decay",
+        0
+      ],
+      "obj-preset": [
+        "Preset",
+        "Preset",
+        0
+      ],
+      "obj-clip": [
+        "ClipSelect",
+        "Clip",
+        0
+      ],
+      "obj-mode": [
+        "EffectMode",
+        "Mode",
+        0
+      ]
+    },
+    "latency": 0,
+    "is_mpe": 0,
+    "external_mpe_tuning_enabled": 0,
+    "minimum_live_version": "",
+    "minimum_max_version": "",
+    "platform_compatibility": 0,
+    "project": {
+      "version": 1,
+      "creationdate": 3590052493,
+      "modificationdate": 3590052493,
+      "viewrect": [
+        0,
+        0,
+        300,
+        500
+      ],
+      "autoorganize": 1,
+      "hideprojectwindow": 1,
+      "showdependencies": 1,
+      "autolocalize": 0,
+      "contents": {
+        "patchers": {}
+      },
+      "layout": {},
+      "searchpath": {},
+      "detailsvisible": 0,
+      "amxdtype": 1633771873,
+      "readonly": 0,
+      "devpathtype": 0,
+      "devpath": ".",
+      "sortmode": 0,
+      "viewmode": 0,
+      "includepackages": 0
+    },
+    "autosave": 0,
+    "oscreceiveudpport": 0
+  }
+}
